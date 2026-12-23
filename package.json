@@ -1,0 +1,14 @@
+{
+  "name": "pi-vim-mode",
+  "version": "0.1.0",
+  "description": "Vim-style modal editing for the pi coding agent input editor",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT",
+  "pi": {
+    "extensions": [
+      "./extensions/vim-mode.ts"
+    ]
+  }
+}
