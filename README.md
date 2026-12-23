@@ -5,10 +5,10 @@ Vim-style modal editing for the [pi](https://pi.dev) coding agent's input editor
 ## Install
 
 ```bash
-pi install git:github.com/<your-github-user>/pi-vim-mode
+pi install git:github.com/jlangston/pi-vim-mode
 ```
 
-Try it without installing: `pi -e git:github.com/<your-github-user>/pi-vim-mode`
+Try it without installing: `pi -e git:github.com/jlangston/pi-vim-mode`
 
 ## Keys
 
